@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AnimeTHgs — Watch Anime</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <meta name="description" content="AnimeTHgs — curated anime streaming vibes for your GitHub Page." />
+  <style>
+    :root{--bg:#041028;--panel:#07203a;--accent:#00a8ff;--muted:#9fb6d1;--glass: rgba(255,255,255,0.04);--card: rgba(255,255,255,0.03);--radius:14px;font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    *{box-sizing:border-box}html,body{height:100%}body{margin:0;background: linear-gradient(180deg, #021627 0%, var(--bg) 60%);color:#e6f3ff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.35;}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;position:sticky;top:0;z-index:50;background: linear-gradient(180deg, rgba(2,6,23,0.75), rgba(2,6,23,0.35));backdrop-filter: blur(6px);border-bottom:1px solid rgba(255,255,255,0.03);}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#7b61ff);display:flex;align-items:center;justify-content:center;font-weight:800;color:#00121a;font-family:'Montserrat',sans-serif;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,0.6);}
+    .brand h1{font-size:16px;margin:0}nav{display:flex;gap:18px;align-items:center}nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}.search{display:flex;align-items:center;gap:10px;background:var(--glass);padding:8px 10px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}.search input{background:transparent;border:0;outline:none;color:inherit;font-size:14px}.cta{background:var(--accent);color:#00111a;padding:8px 14px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+    .container{max-width:1200px;margin:30px auto;padding:0 20px}.hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center}.hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:28px;border-radius:18px}.hero h2{font-size:36px;margin:0 0 10px;font-family:'Montserrat',sans-serif}.sub{color:var(--muted);margin-bottom:18px}.hero .btns{display:flex;gap:12px}.pill{background:var(--card);padding:8px 12px;border-radius:999px;font-weight:600}
+    .poster{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(2,8,20,0.7)}.poster img{display:block;width:100%;height:100%;object-fit:cover}
+    .row{margin-top:28px}.row-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.row-header h3{margin:0;font-size:18px}.row-header a{color:var(--muted);font-size:13px;text-decoration:none}
+    .carousel{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px}.card{min-width:180px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));overflow:hidden;border:1px solid rgba(255,255,255,0.03)}.card img{width:100%;height:240px;object-fit:cover;display:block}.card .meta{padding:10px}.meta h4{margin:0 0 6px;font-size:14px}.meta p{margin:0;font-size:12px;color:var(--muted)}
+    footer{margin-top:60px;padding:24px 0;color:var(--muted);text-align:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.poster{height:220px}.card img{height:160px}}
+    .carousel::-webkit-scrollbar{height:8px}.carousel::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.06);border-radius:999px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">AT</div>
+      <div>
+        <h1>AnimeTHgs</h1>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">Stream your anime picks</div>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#shows">Shows</a>
+      <a href="#movies">Movies</a>
+      <a href="#catalog">Catalog</a>
+      <div class="search" role="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden style="opacity:0.9"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <input placeholder='Search anime, e.g. "Naruto"' aria-label="Search" />
+      </div>
+      <button class="cta">Sign In</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div style="display:flex;gap:16px;align-items:center">
+          <div style="flex:1">
+            <h2>Top picks this week — curated for AnimeTHgs</h2>
+            <p class="sub">Handpicked series, movies, and seasonal hits. Click any title to view details or add to your list.</p>
+            <div class="btns">
+              <button class="cta">Watch Now</button>
+              <button class="pill">Add to List</button>
+            </div>
+          </div>
+          <div style="width:220px">
+            <div class="pill" style="margin-bottom:10px">New Release</div>
+            <div style="font-size:13px;color:var(--muted)">Updated: Nov 20, 2025</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="poster">
+        <img src="assets/hero-poster.jpg" alt="Hero poster - replace with your image" />
+      </div>
+    </section>
+
+    <section class="row" id="shows">
+      <div class="row-header">
+        <h3>Trending Now</h3>
+        <a href="#">See all</a>
+      </div>
+      <div class="carousel" role="list">
+        <div class="card" role="listitem"><img src="assets/thumb1.jpg" alt="Thumb 1"><div class="meta"><h4>Ninja Sky</h4><p>Season 2 • Action • 24m</p></div></div>
+        <div class="card"><img src="assets/thumb2.jpg" alt="Thumb 2"><div class="meta"><h4>Starbound Academy</h4><p>Season 1 • Drama • 30m</p></div></div>
+        <div class="card"><img src="assets/thumb3.jpg" alt="Thumb 3"><div class="meta"><h4>Ghostlight</h4><p>Movie • Fantasy • 1h 40m</p></div></div>
+        <div class="card"><img src="assets/thumb4.jpg" alt="Thumb 4"><div class="meta"><h4>Mecha Dawn</h4><p>Season 3 • Mecha • 25m</p></div></div>
+        <div class="card"><img src="assets/thumb5.jpg" alt="Thumb 5"><div class="meta"><h4>Quiet Village</h4><p>Slice of Life • 22m</p></div></div>
+      </div>
+    </section>
+
+    <section class="row" id="movies">
+      <div class="row-header">
+        <h3>Recently Added</h3>
+        <a href="#">Browse movies</a>
+      </div>
+      <div class="carousel">
+        <div class="card"><img src="assets/movie1.jpg" alt="Movie 1"><div class="meta"><h4>Blade of Sakura</h4><p>2025 • Action • 1h 55m</p></div></div>
+        <div class="card"><img src="assets/movie2.jpg" alt="Movie 2"><div class="meta"><h4>Winds of Tomorrow</h4><p>2024 • Drama • 2h</p></div></div>
+        <div class="card"><img src="assets/movie3.jpg" alt="Movie 3"><div class="meta"><h4>Neon Samurai</h4><p>2025 • Sci-Fi • 1h 48m</p></div></div>
+      </div>
+    </section>
+
+    <section class="row" id="catalog">
+      <div class="row-header"><h3>Editor's Picks</h3><a href="#">More picks</a></div>
+      <div class="carousel">
+        <div class="card"><img src="assets/pick1.jpg" alt="Pick 1"><div class="meta"><h4>Moonlight Swords</h4><p>Classic • 26m</p></div></div>
+        <div class="card"><img src="assets/pick2.jpg" alt="Pick 2"><div class="meta"><h4>Rogue Planet</h4><p>Sci-Fi • 24m</p></div></div>
+        <div class="card"><img src="assets/pick3.jpg" alt="Pick 3"><div class="meta"><h4>Promise of Rain</h4><p>Romance • 22m</p></div></div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="max-width:1000px;margin:0 auto">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div style="text-align:left"><strong>AnimeTHgs</strong><div style="font-size:13px;color:var(--muted)">© AnimeTHgs — curated demo site</div></div>
+          <div style="color:var(--muted);font-size:13px">Privacy • Terms • Contact</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.card').forEach(c=>{c.style.cursor='pointer';c.addEventListener('click', ()=>{alert('Preview: replace this with a modal or link to the anime page.');})})
+  </script>
+</body>
+</html>
